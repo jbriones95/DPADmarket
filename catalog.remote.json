@@ -256,6 +256,20 @@
       "platform": "Android",
       "inputSupport": "Android TV supported; D-pad on keypad phones needs testing",
       "apkAsset": "Chora-v1.31.1-Release.apk"
+    },
+    {
+      "id": "teleflip",
+      "packageId": "com.teleflip.app",
+      "name": "TeleFlip",
+      "developer": "Kaleaon",
+      "repository": "https://github.com/Kaleaon/Teleflip",
+      "releaseApi": "https://api.github.com/repos/Kaleaon/Teleflip/releases/latest",
+      "category": "Communication",
+      "summary": "A Telegram client built for keypad and flip phones.",
+      "curatorNote": "Built and tested on a Schok SC3218 (Android 8.1 Go). Fully navigable by D-pad and keypad with T9 text entry; no touchscreen or Google Play Services needed.",
+      "license": "GPL-3.0",
+      "platform": "Android",
+      "inputSupport": "Full D-pad and keypad"
     }
   ]
 }
