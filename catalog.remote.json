@@ -256,6 +256,36 @@
       "platform": "Android",
       "inputSupport": "Android TV supported; D-pad on keypad phones needs testing",
       "apkAsset": "Chora-v1.31.1-Release.apk"
+    },
+    {
+      "id": "dumb-snake",
+      "packageId": "ca.riddlesdumbapps.dumbsnake",
+      "name": "Dumb Snake",
+      "developer": "riddlesdumbapps",
+      "repository": "https://github.com/riddlesdumbapps/riddlesdumbapps",
+      "releaseApi": "https://api.github.com/repos/riddlesdumbapps/riddlesdumbapps/releases/latest",
+      "category": "Games",
+      "summary": "An offline retro snake game with a top 10 and old school graphics.",
+      "curatorNote": "Tested by the developer on the Sonim XP3plus 5G (X320); needs device testing on other phones. No ads, accounts, or permissions.",
+      "license": "GPL-3.0",
+      "platform": "Android",
+      "inputSupport": "D-pad and keypad supported",
+      "apkAsset": "Dumb-Snake"
+    },
+    {
+      "id": "dumb-bricks",
+      "packageId": "ca.riddlesdumbapps.dumbbricks",
+      "name": "Dumb Bricks",
+      "developer": "riddlesdumbapps",
+      "repository": "https://github.com/riddlesdumbapps/riddlesdumbapps",
+      "releaseApi": "https://api.github.com/repos/riddlesdumbapps/riddlesdumbapps/releases/latest",
+      "category": "Games",
+      "summary": "An offline brick breaker with 20 levels, power-ups, and a top 10.",
+      "curatorNote": "Tested by the developer on the Sonim XP3plus 5G (X320); needs device testing on other phones. No ads, accounts, or permissions.",
+      "license": "GPL-3.0",
+      "platform": "Android",
+      "inputSupport": "D-pad and keypad supported",
+      "apkAsset": "Dumb-Bricks"
     }
   ]
 }
